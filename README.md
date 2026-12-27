@@ -1,0 +1,106 @@
+<h1 align="center">Aaron Agapito</h1>
+
+<p align="center">
+  Estudante de Sistemas de Informação na UFVJM &nbsp;|&nbsp; Desenvolvimento back-end com Java e Spring Boot &nbsp;|&nbsp; Análise de dados
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aaronagapito"><img src="https://img.shields.io/badge/LinkedIn-aaronagapito-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:aaronagapito10@gmail.com"><img src="https://img.shields.io/badge/E--mail-aaronagapito10%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <img src="https://img.shields.io/badge/Diamantina-MG-555555?style=flat-square" alt="Diamantina, MG">
+</p>
+
+---
+
+## Sobre
+
+Sou estudante de Sistemas de Informação na Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) e atuo como analista de dados freelancer. Meu interesse está na interseção entre **desenvolvimento back-end** e **dados**: construir sistemas que registram as operações de um negócio de forma confiável e transformar esses registros em informação para a tomada de decisão.
+
+Busco uma oportunidade de **estágio em desenvolvimento back-end ou em dados** a partir de 2027.
+
+## Experiência
+
+**Analista de dados freelancer**
+Atendimento a pequenas empresas na organização de dados financeiros e operacionais.
+
+- Construção de planilhas financeiras e controles de receitas, despesas e vendas.
+- Desenvolvimento de dashboards em Power BI e Excel com indicadores para os gestores.
+- Levantamento das necessidades com os clientes e entrega de soluções adaptadas à rotina de cada negócio.
+
+## Projeto em destaque
+
+### [academia-api](https://github.com/aaronagapito/academia-api)
+
+API REST para o gerenciamento completo de uma academia: clientes, grade de aulas, agendamentos com regras de reembolso, lanchonete e loja com controle de estoque, financeiro com balanço mensal e relatórios gerenciais.
+
+| Aspecto | Implementação |
+|---|---|
+| Arquitetura | Camadas (controller, service, repository), DTOs e regras de negócio nas entidades |
+| Segurança | Spring Security com HTTP Basic, BCrypt e perfis de funcionário e administrador |
+| Banco de dados | PostgreSQL em produção e H2 em desenvolvimento, com migrations versionadas pelo Flyway |
+| Qualidade | 75 testes automatizados (JUnit 5 e MockMvc) |
+| Integração contínua | GitHub Actions executando os testes com H2, com PostgreSQL e um teste de fumaça da imagem Docker |
+| Implantação | Dockerfile multi-stage e Docker Compose (API e banco com um único comando) |
+| Documentação | Swagger/OpenAPI e README com mais de 40 regras de negócio documentadas |
+
+<p>
+  <img src="https://img.shields.io/badge/Java-17-555555?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17">
+  <img src="https://img.shields.io/badge/Spring_Boot-4-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <a href="https://github.com/aaronagapito/academia-api/actions/workflows/ci.yml"><img src="https://github.com/aaronagapito/academia-api/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+</p>
+
+## Em desenvolvimento
+
+**Organizador de gastos (ETL e dashboard).** Pipeline que extrai transações financeiras de arquivos de origem, padroniza e categoriza os dados, carrega em um banco relacional e apresenta os resultados em um dashboard.
+
+## Tecnologias
+
+**Back-end**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-555555?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security">
+  <img src="https://img.shields.io/badge/Hibernate%2FJPA-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate/JPA">
+  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5">
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven">
+  <img src="https://img.shields.io/badge/Flask-555555?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+</p>
+
+**Dados**
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-555555?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel">
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
+</p>
+
+**Infraestrutura e ferramentas**
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger">
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
+</p>
+
+**Também utilizo:** JavaScript, HTML, CSS e C++.
+
+## Formação
+
+**Bacharelado em Sistemas de Informação** — Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM), Campus JK, Diamantina-MG.
+
+Disciplinas relacionadas: Programação Orientada a Objetos, Algoritmos e Estruturas de Dados, Banco de Dados I e II, Redes de Computadores, Inteligência Artificial, Estatística, Pesquisa Operacional e Sistemas de Apoio à Decisão.
+
+## Contato
+
+Estou aberto a conversar sobre oportunidades de estágio, projetos e trabalhos com dados.
+
+- LinkedIn: [linkedin.com/in/aaronagapito](https://www.linkedin.com/in/aaronagapito)
+- E-mail: [aaronagapito10@gmail.com](mailto:aaronagapito10@gmail.com)
