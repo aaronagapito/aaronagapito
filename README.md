@@ -14,13 +14,13 @@
 
 ## Sobre
 
-Sou estudante de Sistemas de Informação na Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM). De outubro de 2025 a dezembro de 2026, atuei como analista de TI na Rota 88 Delivery, rede de delivery de Belo Horizonte, trabalhando com dados, sistemas de gestão e integração de plataformas. Meu interesse está na interseção entre **desenvolvimento back-end** e **dados**: construir sistemas que registram as operações de um negócio de forma confiável e transformar esses registros em informação para a tomada de decisão.
+Sou estudante de Sistemas de Informação na Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM). De outubro de 2025 a dezembro de 2026, atuei como analista de suporte de TI na Rota 88 Delivery, rede de delivery de Belo Horizonte, trabalhando com dados, sistemas de gestão e integração de plataformas. Meu interesse está na interseção entre **desenvolvimento back-end** e **dados**: construir sistemas que registram as operações de um negócio de forma confiável e transformar esses registros em informação para a tomada de decisão.
 
 Busco uma oportunidade de **estágio em desenvolvimento back-end ou em dados** a partir de 2027.
 
 ## Experiência
 
-**Analista de TI** &nbsp;|&nbsp; Rota 88 Delivery, Belo Horizonte - MG &nbsp;|&nbsp; out. 2025 – dez. 2026<br>
+**Analista de Suporte de TI** &nbsp;|&nbsp; Rota 88 Delivery, Belo Horizonte - MG &nbsp;|&nbsp; out. 2025 – dez. 2026<br>
 Dados, sistemas de gestão e integração de plataformas em uma rede de delivery com várias unidades.
 
 - Administração da plataforma de gestão **Saipos**, sistema central que consolida pedidos, estoque, caixa e vendas de todas as unidades.
