@@ -1,31 +1,33 @@
-<h1 align="center">Aaron Agapito</h1>
+<h1 align="center">Aaron Araújo Agapito Guedes</h1>
 
 <p align="center">
   Estudante de Sistemas de Informação na UFVJM &nbsp;|&nbsp; Desenvolvimento back-end com Java e Spring Boot &nbsp;|&nbsp; Análise de dados
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aaronagapito"><img src="https://img.shields.io/badge/LinkedIn-aaronagapito-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/aaronagapito"><img src="https://img.shields.io/badge/LinkedIn-aaronagapito-0A66C2?style=flat-square" alt="LinkedIn"></a>
   <a href="mailto:aaronagapito10@gmail.com"><img src="https://img.shields.io/badge/E--mail-aaronagapito10%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <img src="https://img.shields.io/badge/Diamantina-MG-555555?style=flat-square" alt="Diamantina, MG">
+  <img src="https://img.shields.io/badge/Diamantina_e_Montes_Claros-MG-555555?style=flat-square" alt="Diamantina e Montes Claros, MG">
 </p>
 
 ---
 
 ## Sobre
 
-Sou estudante de Sistemas de Informação na Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM) e atuo como analista de dados freelancer. Meu interesse está na interseção entre **desenvolvimento back-end** e **dados**: construir sistemas que registram as operações de um negócio de forma confiável e transformar esses registros em informação para a tomada de decisão.
+Sou estudante de Sistemas de Informação na Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM). De outubro de 2025 a dezembro de 2026, atuei como analista de TI na Rota 88 Delivery, rede de delivery de Belo Horizonte, trabalhando com dados, sistemas de gestão e integração de plataformas. Meu interesse está na interseção entre **desenvolvimento back-end** e **dados**: construir sistemas que registram as operações de um negócio de forma confiável e transformar esses registros em informação para a tomada de decisão.
 
 Busco uma oportunidade de **estágio em desenvolvimento back-end ou em dados** a partir de 2027.
 
 ## Experiência
 
-**Analista de dados freelancer**
-Atendimento a pequenas empresas na organização de dados financeiros e operacionais.
+**Analista de TI** &nbsp;|&nbsp; Rota 88 Delivery, Belo Horizonte - MG &nbsp;|&nbsp; out. 2025 – dez. 2026<br>
+Dados, sistemas de gestão e integração de plataformas em uma rede de delivery com várias unidades.
 
+- Administração da plataforma de gestão **Saipos**, sistema central que consolida pedidos, estoque, caixa e vendas de todas as unidades.
+- Configuração e mapeamento dos **códigos PDV** que vinculam os produtos do cardápio do iFood aos itens cadastrados na Saipos, garantindo que cada pedido chegue corretamente ao sistema e à produção.
+- **Integração completa com o iFood**: cadastro e manutenção do cardápio, recebimento de pedidos, conferência de caixa e relatórios de vendas.
+- Desenvolvimento de **dashboards em Power BI** com os dados exportados da Saipos, consolidando o desempenho financeiro e operacional das unidades para apoiar as decisões da direção.
 - Construção de planilhas financeiras e controles de receitas, despesas e vendas.
-- Desenvolvimento de dashboards em Power BI e Excel com indicadores para os gestores.
-- Levantamento das necessidades com os clientes e entrega de soluções adaptadas à rotina de cada negócio.
 
 ## Projeto em destaque
 
