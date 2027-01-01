@@ -29,7 +29,7 @@ Dados, sistemas de gestão e integração de plataformas em uma rede de delivery
 - Desenvolvimento de **dashboards em Power BI** com os dados exportados da Saipos, consolidando o desempenho financeiro e operacional das unidades para apoiar as decisões da direção.
 - Construção de planilhas financeiras e controles de receitas, despesas e vendas.
 
-## Projeto em destaque
+## Projetos em destaque
 
 ### [academia-api](https://github.com/aaronagapito/academia-api)
 
@@ -53,9 +53,28 @@ API REST para o gerenciamento completo de uma academia: clientes, grade de aulas
   <a href="https://github.com/aaronagapito/academia-api/actions/workflows/ci.yml"><img src="https://github.com/aaronagapito/academia-api/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
 
-## Em desenvolvimento
+### [organizador-gastos](https://github.com/aaronagapito/organizador-gastos)
 
-**Organizador de gastos (ETL e dashboard).** Pipeline que extrai transações financeiras de arquivos de origem, padroniza e categoriza os dados, carrega em um banco relacional e apresenta os resultados em um dashboard.
+Pipeline de dados (ETL) em Python que reúne extratos bancários e faturas de cartão em formatos diferentes, padroniza e categoriza as transações, grava o histórico em banco de dados com importação incremental e apresenta os resultados em um dashboard interativo.
+
+**Demonstração online:** [organizador-gastos-aaron.streamlit.app](https://organizador-gastos-aaron.streamlit.app)
+
+| Aspecto | Implementação |
+|---|---|
+| Extração | Leitura de arquivos no padrão brasileiro e internacional, com detecção automática do formato |
+| Transformação | Remoção de duplicidades, categorização por regras editáveis e tratamento de transferências e estornos |
+| Carga | SQLAlchemy com SQLite e PostgreSQL; importação incremental sem duplicar registros |
+| Dashboard | Streamlit e Plotly, com indicadores, gráficos por mês e categoria e filtros |
+| Qualidade | 60 testes automatizados com pytest, incluindo o dashboard |
+| Integração contínua | GitHub Actions testando em quatro versões do Python, com PostgreSQL e com Docker Compose |
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <a href="https://github.com/aaronagapito/organizador-gastos/actions/workflows/ci.yml"><img src="https://github.com/aaronagapito/organizador-gastos/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+</p>
 
 ## Tecnologias
 
@@ -77,6 +96,8 @@ API REST para o gerenciamento completo de uma academia: clientes, grade de aulas
   <img src="https://img.shields.io/badge/SQL-555555?style=flat-square" alt="SQL">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel">
   <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R">
